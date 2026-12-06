@@ -15,7 +15,7 @@ vi.mock("next-intl/server", () => ({
   getMessages: async () => ({}),
   getTranslations: async () => (key: string) => key,
 }));
-vi.mock("@/components/navigation", () => ({ Logo: () => null }));
+vi.mock("@/components/navigation", () => ({ PublicHomeLogo: () => null }));
 vi.mock("@/features/auth/google-button", () => ({
   GoogleButton: () => <button>Google</button>,
 }));

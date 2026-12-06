@@ -6,7 +6,7 @@ import type { Database } from "@/types/database";
 const sql = readFileSync(
   join(process.cwd(), "supabase/migrations/20260807160000_focus_schema.sql"),
   "utf8",
-);
+).replace(/\r\n/g, "\n");
 const executableSql = sql.replace(/^--.*$/gm, "");
 const guidedPlanSql = readFileSync(
   join(

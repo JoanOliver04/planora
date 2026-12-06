@@ -91,7 +91,7 @@ describe("service worker update safety", () => {
     const imageSizes = [
       ...logo.matchAll(/width=\{(\d+)\}\s+height=\{(\d+)\}/g),
     ];
-    expect(imageSizes).toHaveLength(3);
+    expect(imageSizes).toHaveLength(4);
     for (const [, width, height] of imageSizes) {
       expect(Number(width)).toBeLessThanOrEqual(180);
       expect(Number(height)).toBeLessThanOrEqual(180);
