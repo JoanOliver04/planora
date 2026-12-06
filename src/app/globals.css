@@ -94,13 +94,8 @@
   font-size: 1rem;
   font-weight: 650;
 }
-.app-about-heading span,
-.app-about > .muted {
+.app-about-heading span {
   font-size: 0.8125rem;
-}
-.app-about > .muted {
-  max-width: 60ch;
-  margin: 0.5rem 0;
 }
 .app-about nav {
   display: flex;

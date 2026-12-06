@@ -223,14 +223,6 @@
       "sha256": "23059331113ecb07d9cad9bcc4c3a58fb7844c26f89f7ac60cc7cdbcce987a06",
       "width": 1440,
       "height": 808
-    },
-    {
-      "id": "69",
-      "file": "readme/69-demo-theme-mobile-dark-es.webp",
-      "title": "Ajustes de la demo en móvil con el tema oscuro elegido",
-      "sha256": "07dddbb580e02c7fa8b6bc6874d851d2f33d14b582d502371f090d84e5af7761",
-      "width": 780,
-      "height": 1774
     }
   ],
   "portfolio": [
@@ -273,14 +265,6 @@
       "sha256": "755c159f67401df922e01c98603cb6d1723a02557f779dcc332428c278a31365",
       "width": 2400,
       "height": 1347
-    },
-    {
-      "id": "69",
-      "file": "portfolio/69-demo-theme-mobile-dark-es.webp",
-      "title": "Ajustes de la demo en móvil con el tema oscuro elegido",
-      "sha256": "b5df490661eb53be1f076aea877cb889a45a2e489e758e7f04629ed1307fb927",
-      "width": 1170,
-      "height": 2661
     },
     {
       "id": "15",

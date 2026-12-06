@@ -4276,65 +4276,6 @@
         "reviewedAt": "2026-11-27T22:12:43.743Z",
         "note": "Revisión visual de las nueve hojas de contacto: encuadres de escritorio y móvil, semana completa y estados de la demo pública en claro y oscuro."
       }
-    },
-    {
-      "id": "69",
-      "key": "demo-theme",
-      "route": "demo/settings",
-      "title": "Ajustes de la demo en móvil con el tema oscuro elegido",
-      "locale": "es",
-      "theme": "dark",
-      "device": "mobile",
-      "width": 390,
-      "height": 887,
-      "scale": 3,
-      "action": "demo-theme",
-      "reason": "El tema oscuro refuerza la concentración y permite mostrar el contraste real de la interfaz.",
-      "endAt": ".app-about",
-      "readme": "demo-mobile",
-      "portfolio": true,
-      "filename": "69-demo-theme-mobile-dark-es.png",
-      "status": "captured",
-      "attempt": 1,
-      "clock": "2026-11-27T09:24:00.000Z",
-      "path": "/es/demo/settings",
-      "bytes": 322933,
-      "sha256": "e557453b8503fa5cd2cc412b8ccc58a4ae809cea857bcd41e38858723768538e",
-      "audit": {
-        "width": 390,
-        "height": 887,
-        "overflow": 0,
-        "brokenImages": [],
-        "loading": [],
-        "alerts": [],
-        "dialogs": 0,
-        "empty": [],
-        "clippedControls": [],
-        "nav": {
-          "top": 820.40625,
-          "height": 66.59375,
-          "bottom": 887
-        },
-        "theme": "dark",
-        "locale": "es",
-        "scrollY": 0
-      },
-      "errors": [],
-      "capturedAt": "2026-11-27T22:10:53.435Z",
-      "fixtureDate": "2026-11-27",
-      "fixtureVersion": "planora-editorial-v4",
-      "sourceCommit": "fc335298750721e13f18215e7df9fbac9afb3f49",
-      "captureCodeSha256": "ad85ecd07e99513eb1660d3164ba46b85f50b42fa5e7e9a2c4bc1d70b9bb6bc8",
-      "pixels": {
-        "width": 1170,
-        "height": 2661
-      },
-      "visualReview": {
-        "status": "accepted",
-        "sha256": "e557453b8503fa5cd2cc412b8ccc58a4ae809cea857bcd41e38858723768538e",
-        "reviewedAt": "2026-11-27T22:12:43.745Z",
-        "note": "Revisión visual de las nueve hojas de contacto: encuadres de escritorio y móvil, semana completa y estados de la demo pública en claro y oscuro."
-      }
     }
   ],
   "formatVersion": 1,
@@ -4575,14 +4516,6 @@
         "sha256": "23059331113ecb07d9cad9bcc4c3a58fb7844c26f89f7ac60cc7cdbcce987a06",
         "width": 1440,
         "height": 808
-      },
-      {
-        "id": "69",
-        "file": "readme/69-demo-theme-mobile-dark-es.webp",
-        "title": "Ajustes de la demo en móvil con el tema oscuro elegido",
-        "sha256": "07dddbb580e02c7fa8b6bc6874d851d2f33d14b582d502371f090d84e5af7761",
-        "width": 780,
-        "height": 1774
       }
     ],
     "portfolio": [
@@ -4625,14 +4558,6 @@
         "sha256": "755c159f67401df922e01c98603cb6d1723a02557f779dcc332428c278a31365",
         "width": 2400,
         "height": 1347
-      },
-      {
-        "id": "69",
-        "file": "portfolio/69-demo-theme-mobile-dark-es.webp",
-        "title": "Ajustes de la demo en móvil con el tema oscuro elegido",
-        "sha256": "b5df490661eb53be1f076aea877cb889a45a2e489e758e7f04629ed1307fb927",
-        "width": 1170,
-        "height": 2661
       },
       {
         "id": "15",

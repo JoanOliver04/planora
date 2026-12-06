@@ -56,9 +56,6 @@ export async function prepareScene(page, scene, fixture) {
       await page.getByRole("link", { name: "See my statistics" }).click();
       await expect(page.locator(".demo-session-receipt")).toContainText("15 s");
       break;
-    case "demo-theme":
-      await page.getByLabel("Tema de la demo").selectOption("dark");
-      break;
     case "none":
       break;
     case "landing-cta":

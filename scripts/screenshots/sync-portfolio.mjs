@@ -36,15 +36,8 @@ const demoCopy = {
       es: "La sesión completada aparece en el informe semanal de enfoque",
     },
   },
-  69: {
-    label: { en: "Demo theme", es: "Tema de la demo" },
-    caption: {
-      en: "Demo settings on mobile after switching from light to dark",
-      es: "Ajustes de la demo en móvil después de cambiar del modo claro al oscuro",
-    },
-  },
 };
-if (selections.length !== 14 || !source.includes('id: "planora"'))
+if (selections.length !== 13 || !source.includes('id: "planora"'))
   throw new Error("Unexpected gallery or portfolio structure.");
 const start = source.indexOf("    images: [", source.indexOf('id: "planora"'));
 const end = source.indexOf("    technologies:", start);

@@ -80,7 +80,6 @@ const captions = {
   66: "Plan your day from Today",
   67: "Try a 15-second Focus session",
   68: "See your session in Statistics",
-  69: "Choose a theme in Settings",
 };
 const orders = {
   portfolio: [
@@ -89,7 +88,6 @@ const orders = {
     "66",
     "67",
     "68",
-    "69",
     "15",
     "43",
     "47",
@@ -250,7 +248,7 @@ export async function generateAssets(manifest, { updateReadme = false } = {}) {
     "",
     "## Selecciones recomendadas",
     "",
-    "README: portada, cuatro capturas de la agenda de demostración y una galería del espacio privado en escritorio y móvil. Cada WebP enlaza a la captura PNG de resolución completa.",
+    "El README incluye la portada, tres capturas de la agenda de demostración y una galería del espacio privado en escritorio y móvil. Cada WebP enlaza a la captura PNG de resolución completa.",
     "",
     ...["portfolio", "linkedin"].flatMap((kind) => [
       "### " +
@@ -430,7 +428,7 @@ async function updateReadmeGallery(images, selections) {
   if (
     !hero ||
     demo.length !== 2 ||
-    demoPhones.length !== 2 ||
+    demoPhones.length !== 1 ||
     main.length !== 8 ||
     phones.length < 4 ||
     selections.portfolio.length < 10 ||
@@ -454,7 +452,7 @@ async function updateReadmeGallery(images, selections) {
     "",
     table(demo),
     "",
-    table(demoPhones, "84%"),
+    table(demoPhones, "300"),
     "",
     "## Screenshots",
     "",

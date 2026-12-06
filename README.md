@@ -9,7 +9,7 @@
   A private, bilingual and mobile-first planner built for flexible routines.
 </p>
 
-<p align="center">An app by <strong>JVOR Studios</strong>, a one-person independent studio creating apps and games.</p>
+<p align="center">An app by <strong>JVOR Studios</strong>.</p>
 
 <p align="center">
   <a href="https://planora-lake-one.vercel.app">
@@ -138,8 +138,7 @@ Add a task, try a 15-second Focus session and see the result in Statistics. The 
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top"><strong>Try a 15-second Focus session</strong><br/><a href="docs/images/67-demo-focus-mobile-light-en.png"><img src="docs/images/readme/67-demo-focus-mobile-light-en.webp" alt="Planora: Try a 15-second Focus session" width="84%" /></a></td>
-    <td width="50%" align="center" valign="top"><strong>Choose a theme in Settings</strong><br/><a href="docs/images/69-demo-theme-mobile-dark-es.png"><img src="docs/images/readme/69-demo-theme-mobile-dark-es.webp" alt="Planora: Choose a theme in Settings" width="84%" /></a></td>
+    <td width="50%" align="center" valign="top"><strong>Try a 15-second Focus session</strong><br/><a href="docs/images/67-demo-focus-mobile-light-en.png"><img src="docs/images/readme/67-demo-focus-mobile-light-en.webp" alt="Planora: Try a 15-second Focus session" width="300" /></a></td>
   </tr>
 </table>
 

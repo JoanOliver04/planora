@@ -18,9 +18,9 @@ Los límites de captura se alinean con grupos, tarjetas o paneles completos. Sem
 
 ## Selecciones recomendadas
 
-README: portada, cuatro capturas de la agenda de demostración y una galería del espacio privado en escritorio y móvil. Cada WebP enlaza a la captura PNG de resolución completa.
+El README incluye la portada, tres capturas de la agenda de demostración y una galería del espacio privado en escritorio y móvil. Cada WebP enlaza a la captura PNG de resolución completa.
 
-### Portfolio — 14 imágenes
+### Portfolio — 13 imágenes
 
 Orden sugerido: producto, planificación, gestión, profundidad de Focus, progreso y experiencia móvil. WebP de hasta 2400 px de ancho; las vistas móviles conservan 1170 px.
 
@@ -29,15 +29,14 @@ Orden sugerido: producto, planificación, gestión, profundidad de Focus, progre
 3. [66-demo-today-desktop-light-es.webp](images/portfolio/66-demo-today-desktop-light-es.webp) — Agenda de la demo con captura de tareas y acceso a Enfoque.
 4. [67-demo-focus-mobile-light-en.webp](images/portfolio/67-demo-focus-mobile-light-en.webp) — Temporizador de prueba de 15 segundos con una tarea vinculada.
 5. [68-demo-statistics-desktop-light-en.webp](images/portfolio/68-demo-statistics-desktop-light-en.webp) — Estadísticas tras completar una sesión de prueba.
-6. [69-demo-theme-mobile-dark-es.webp](images/portfolio/69-demo-theme-mobile-dark-es.webp) — Ajustes de la demo en móvil con el tema oscuro elegido.
-7. [15-tasks-desktop-light-es.webp](images/portfolio/15-tasks-desktop-light-es.webp) — Gestión de tareas, búsqueda, filtros y recurrencias.
-8. [43-focus-home-desktop-light-en.webp](images/portfolio/43-focus-home-desktop-light-en.webp) — Enfoque: presets, inicio rápido y resumen semanal.
-9. [47-focus-countdown-desktop-light-es.webp](images/portfolio/47-focus-countdown-desktop-light-es.webp) — Sesión activa de trabajo profundo.
-10. [50-focus-plan-desktop-dark-en.webp](images/portfolio/50-focus-plan-desktop-dark-en.webp) — Plan estructurado: bloque actual y siguiente.
-11. [12-month-desktop-light-es.webp](images/portfolio/12-month-desktop-light-es.webp) — Calendario mensual con actividad y eventos.
-12. [33-reminders-desktop-light-es.webp](images/portfolio/33-reminders-desktop-light-es.webp) — Centro de notificaciones, recordatorios y alarmas.
-13. [07-today-mobile-light-es.webp](images/portfolio/07-today-mobile-light-es.webp) — Hoy móvil: progreso y tareas de la mañana.
-14. [56-focus-active-mobile-dark-es.webp](images/portfolio/56-focus-active-mobile-dark-es.webp) — Sesión activa de Enfoque en móvil oscuro.
+6. [15-tasks-desktop-light-es.webp](images/portfolio/15-tasks-desktop-light-es.webp) — Gestión de tareas, búsqueda, filtros y recurrencias.
+7. [43-focus-home-desktop-light-en.webp](images/portfolio/43-focus-home-desktop-light-en.webp) — Enfoque: presets, inicio rápido y resumen semanal.
+8. [47-focus-countdown-desktop-light-es.webp](images/portfolio/47-focus-countdown-desktop-light-es.webp) — Sesión activa de trabajo profundo.
+9. [50-focus-plan-desktop-dark-en.webp](images/portfolio/50-focus-plan-desktop-dark-en.webp) — Plan estructurado: bloque actual y siguiente.
+10. [12-month-desktop-light-es.webp](images/portfolio/12-month-desktop-light-es.webp) — Calendario mensual con actividad y eventos.
+11. [33-reminders-desktop-light-es.webp](images/portfolio/33-reminders-desktop-light-es.webp) — Centro de notificaciones, recordatorios y alarmas.
+12. [07-today-mobile-light-es.webp](images/portfolio/07-today-mobile-light-es.webp) — Hoy móvil: progreso y tareas de la mañana.
+13. [56-focus-active-mobile-dark-es.webp](images/portfolio/56-focus-active-mobile-dark-es.webp) — Sesión activa de Enfoque en móvil oscuro.
 
 ### LinkedIn — 10 imágenes
 
@@ -150,7 +149,6 @@ npm run docs:captures -- --check
 | [66-demo-today-desktop-light-es.png](images/66-demo-today-desktop-light-es.png)                             | Agenda de la demo con captura de tareas y acceso a Enfoque    | 1440×948 @2x                     | light | es     | ✓      | ✓         | —        |
 | [67-demo-focus-mobile-light-en.png](images/67-demo-focus-mobile-light-en.png)                               | Temporizador de prueba de 15 segundos con una tarea vinculada | 390×805 @3x                      | light | en     | ✓      | ✓         | —        |
 | [68-demo-statistics-desktop-light-en.png](images/68-demo-statistics-desktop-light-en.png)                   | Estadísticas tras completar una sesión de prueba              | 1440×808 @2x                     | light | en     | ✓      | ✓         | —        |
-| [69-demo-theme-mobile-dark-es.png](images/69-demo-theme-mobile-dark-es.png)                                 | Ajustes de la demo en móvil con el tema oscuro elegido        | 390×887 @3x                      | dark  | es     | ✓      | ✓         | —        |
 
 El inventario completo legible por máquina, los hashes y las comprobaciones están en [manifest.json](images/manifest.json). Las recomendaciones son selecciones editoriales; no publican archivos en ninguna plataforma.
 

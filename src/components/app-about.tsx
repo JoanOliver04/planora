@@ -22,11 +22,6 @@ export function AppAbout({
         </span>
       </div>
       <StudioCredit locale={locale} copyright />
-      <p className="muted">
-        {es
-          ? "Un estudio independiente de una sola persona, dedicado a crear apps y juegos."
-          : "A one-person independent studio creating apps and games."}
-      </p>
       <nav aria-label={es ? "Información de Planora" : "Planora information"}>
         <Link href={`/${locale}/privacy?from=${source}`} prefetch={false}>
           {es ? "Política de privacidad" : "Privacy policy"}

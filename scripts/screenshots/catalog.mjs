@@ -573,20 +573,6 @@ export const scenes = [
       portfolio: true,
     },
   ),
-  make(
-    69,
-    "demo-theme",
-    "demo/settings",
-    "Ajustes de la demo en móvil con el tema oscuro elegido",
-    {
-      ...mobile,
-      ...dark,
-      action: "demo-theme",
-      endAt: ".app-about",
-      readme: "demo-mobile",
-      portfolio: true,
-    },
-  ),
 ].map((scene) => ({
   ...scene,
   filename:
