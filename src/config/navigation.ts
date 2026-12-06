@@ -1,5 +1,6 @@
 import {
   BellRing,
+  BookOpen,
   CalendarDays,
   ChartNoAxesCombined,
   CircleEllipsis,
@@ -34,6 +35,7 @@ export type NavigationId =
   | "templates"
   | "settings"
   | "data"
+  | "help"
   | "more";
 
 export type NavigationItem = {
@@ -161,6 +163,14 @@ export const navigationItems: readonly NavigationItem[] = [
     icon: DatabaseBackup,
     desktopOrder: 15,
     moreOrder: 2,
+    group: "account",
+  },
+  {
+    id: "help",
+    href: "/help",
+    icon: BookOpen,
+    desktopOrder: 16,
+    moreOrder: 3,
     group: "account",
   },
   { id: "more", href: "/more", icon: CircleEllipsis, mobileOrder: 5 },

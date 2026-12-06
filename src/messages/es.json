@@ -42,7 +42,8 @@
     "alarms": "Alarmas",
     "focus": "Enfoque",
     "data": "Tus datos",
-    "more": "Más"
+    "more": "Más",
+    "help": "Ayuda"
   },
   "More": {
     "description": "Accede al resto de herramientas y opciones de Planora.",
@@ -63,7 +64,8 @@
       "categories": "Gestiona las categorías utilizadas en tus planes.",
       "templates": "Reutiliza estructuras y configuraciones guardadas.",
       "settings": "Ajusta la apariencia, el idioma y tus preferencias.",
-      "data": "Exporta o restaura de forma segura tu información."
+      "data": "Exporta o restaura de forma segura tu información.",
+      "help": "Consulta cómo organizar tus tareas, horarios y sesiones de Enfoque."
     }
   },
   "Planning": {
@@ -1191,7 +1193,8 @@
     "showAllTasks": "Ver todas las tareas",
     "showAllEvents": "Ver todos los eventos",
     "completedOneTime": "Completadas",
-    "noMatchingEvents": "No hay eventos en este estado."
+    "noMatchingEvents": "No hay eventos en este estado.",
+    "guideLink": "Guía rápida de Planora"
   },
   "QuickAdd": {
     "label": "Captura rápida",

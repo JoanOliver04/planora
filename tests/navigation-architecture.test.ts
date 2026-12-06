@@ -22,6 +22,7 @@ describe("responsive navigation architecture", () => {
         "templates",
         "settings",
         "data",
+        "help",
       ]),
     );
     expect(
@@ -32,7 +33,7 @@ describe("responsive navigation architecture", () => {
     ).toHaveLength(3);
     expect(
       moreNavigationItems.filter((item) => item.group === "account"),
-    ).toHaveLength(2);
+    ).toHaveLength(3);
     expect(mobileNavigationItems).toHaveLength(5);
     expect(mobileNavigationItems.map((item) => item.id)).not.toContain("focus");
   });

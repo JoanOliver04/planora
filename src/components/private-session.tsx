@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { AppShell } from "@/components/app-shell";
 import { BootstrapRecovery } from "@/components/bootstrap-recovery";
 import { GuidedOnboarding } from "@/features/onboarding/onboarding";
@@ -82,7 +83,11 @@ export async function PrivateSession({
         {!onboardingCompleted && (
           <GuidedOnboarding locale={locale as "es" | "en"} />
         )}
-        <AppShell locale={locale as "es" | "en"}>{children}</AppShell>
+        <AppShell locale={locale as "es" | "en"}>
+          <Fragment key={onboardingCompleted ? "ready" : "setup"}>
+            {children}
+          </Fragment>
+        </AppShell>
       </PrivateIntlProvider>
     </PrivateSessionGuard>
   );

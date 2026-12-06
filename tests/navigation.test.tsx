@@ -54,13 +54,14 @@ describe("main navigation", () => {
     expect(screen.queryByRole("link", { name: "Ajustes" })).toBeNull();
   });
 
-  it("keeps all fifteen direct destinations in the desktop sidebar", () => {
+  it("keeps all sixteen direct destinations in the desktop sidebar", () => {
     renderNavigation("desktop");
-    expect(screen.getAllByRole("link")).toHaveLength(15);
+    expect(screen.getAllByRole("link")).toHaveLength(16);
     expect(screen.getByRole("link", { name: "Enfoque" })).toBeVisible();
     expect(screen.getByRole("link", { name: "Categorías" })).toBeVisible();
     expect(screen.getByRole("link", { name: "Plantillas" })).toBeVisible();
     expect(screen.getByRole("link", { name: "Tus datos" })).toBeVisible();
+    expect(screen.getByRole("link", { name: "Ayuda" })).toBeVisible();
     expect(screen.queryByRole("link", { name: "Más" })).toBeNull();
   });
 
@@ -87,6 +88,7 @@ describe("main navigation", () => {
       "data",
       "history",
       "templates",
+      "help",
       "focus",
       "statistics",
       "reminders",
@@ -100,6 +102,7 @@ describe("main navigation", () => {
     "/focus",
     "/month",
     "/search",
+    "/help",
     "/es/settings/profile",
   ])("keeps More active on %s", (pathname) => {
     routing.pathname = pathname;

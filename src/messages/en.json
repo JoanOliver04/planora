@@ -42,7 +42,8 @@
     "alarms": "Alarms",
     "focus": "Focus",
     "data": "Your data",
-    "more": "More"
+    "more": "More",
+    "help": "Help"
   },
   "More": {
     "description": "Access the rest of Planora's tools and options.",
@@ -63,7 +64,8 @@
       "categories": "Manage the categories used across your plans.",
       "templates": "Reuse saved structures and planning setups.",
       "settings": "Adjust appearance, language and preferences.",
-      "data": "Export or safely restore your Planora information."
+      "data": "Export or safely restore your Planora information.",
+      "help": "Learn how to plan tasks, schedules and Focus sessions."
     }
   },
   "Planning": {
@@ -1191,7 +1193,8 @@
     "showAllTasks": "Show all tasks",
     "showAllEvents": "Show all events",
     "completedOneTime": "Completed",
-    "noMatchingEvents": "There are no events with this status."
+    "noMatchingEvents": "There are no events with this status.",
+    "guideLink": "Quick guide to Planora"
   },
   "QuickAdd": {
     "label": "Quick capture",

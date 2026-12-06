@@ -6,7 +6,7 @@ import { buildFocusHref } from "@/features/focus/focus-deep-link";
 import { useOptionalFocusSessionState } from "@/features/focus/focus-session-context";
 import { FocusTodayShortcuts } from "@/features/focus/focus-today-shortcuts";
 import { isTaskFocusActionAvailable } from "@/features/focus/task-link";
-import { useRouter } from "@/i18n/routing";
+import { Link, useRouter } from "@/i18n/routing";
 import { localDate, localWeek, zonedDate } from "@/lib/dates/timezone";
 import { isCalendarDay, shiftCalendarDay } from "@/lib/dates/calendar-day";
 import {
@@ -248,6 +248,9 @@ export function TodayView({
             {activeSchedule?.name}
             {!isToday && ` · ${t("viewingPastDay")}`}
           </p>
+          <Link className="pill" href="/help" prefetch={false}>
+            {t("guideLink")}
+          </Link>
         </div>
         <div className="today-actions">
           <div className="day-navigation" aria-label={t("chooseDay")}>

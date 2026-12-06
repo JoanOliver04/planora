@@ -16,6 +16,7 @@ const privateSegments = new Set([
   "settings",
   "data",
   "more",
+  "help",
 ]);
 
 export function isPrivateAppPath(pathname: string) {

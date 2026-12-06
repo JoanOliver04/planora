@@ -75,6 +75,7 @@ export async function withLocalWorkspace(
   context: BrowserContext,
   baseURL: string | undefined,
   run: (client: SupabaseClient<Database>, userId: string) => Promise<void>,
+  { prepare = true }: { prepare?: boolean } = {},
 ) {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const anonKey = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY!;
@@ -105,7 +106,7 @@ export async function withLocalWorkspace(
       type: "email",
     });
     expect(verified.error).toBeNull();
-    await prepareLocalProfile(client, false);
+    if (prepare) await prepareLocalProfile(client, false);
     const profile = await client
       .from("profiles")
       .update({ locale: "en", preferences: { showCompleted: true } })
