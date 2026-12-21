@@ -8,7 +8,7 @@ import Link from "next/link";
 import { createClient, isSupabaseConfigured } from "@/lib/supabase/server";
 import { AUTH_TIMEOUT_MS, withTimeout } from "@/lib/bootstrap/timeout";
 import { NotificationToaster } from "@/components/notification-toaster";
-import { StudioCredit } from "@/components/studio-credit";
+import { StudioCopyright, StudioCredit } from "@/components/studio-credit";
 export default async function Login({
   params,
   searchParams,
@@ -44,27 +44,24 @@ export default async function Login({
         Nav: messages.Nav,
       }}
     >
+      <NotificationToaster />
       <main className="login">
-        <NotificationToaster />
         <div className="login-card surface">
           <section className="login-copy">
             <PublicHomeLogo locale={locale} variant="login" />
-            <div style={{ marginTop: "auto", paddingTop: "8rem" }}>
+            <div className="login-intro">
               <Sparkles size={30} />
-              <h1
-                className="title"
-                style={{ fontSize: "clamp(2.6rem,6vw,4.5rem)", maxWidth: 520 }}
-              >
-                {t("title")}
-              </h1>
+              <h1 className="title">{t("title")}</h1>
               <p style={{ fontSize: "1.15rem", opacity: 0.78, maxWidth: 430 }}>
                 {t("subtitle")}
               </p>
             </div>
           </section>
           <section className="login-form">
-            <h2>Planora</h2>
-            <StudioCredit locale={locale} copyright />
+            <div>
+              <h2>Planora</h2>
+              <StudioCredit locale={locale} />
+            </div>
             <p className="muted">{t("subtitle")}</p>
             {error === "oauth" ? (
               <p className="auth-error" role="alert">
@@ -105,6 +102,9 @@ export default async function Login({
             </div>
           </section>
         </div>
+        <footer className="login-footer">
+          <StudioCopyright locale={locale} />
+        </footer>
       </main>
     </NextIntlClientProvider>
   );

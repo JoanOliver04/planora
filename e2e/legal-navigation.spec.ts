@@ -16,6 +16,29 @@ const locales = [
   },
 ] as const;
 
+test("the login copyright closes the page below every action", async ({
+  page,
+}) => {
+  for (const { locale } of locales) {
+    await page.goto(`/${locale}/login`);
+    const copyright = page.locator(".login-footer small");
+    await expect(copyright).toHaveText(
+      locale === "es"
+        ? "© 2026 JVOR Studios. Todos los derechos reservados."
+        : "© 2026 JVOR Studios. All rights reserved.",
+    );
+    await expect(page.getByText(/© 2026 JVOR Studios/)).toHaveCount(1);
+    await copyright.scrollIntoViewIfNeeded();
+    await expect(copyright).toBeInViewport();
+    const card = await page.locator(".login-card").boundingBox();
+    const notice = await copyright.boundingBox();
+    expect(notice!.y).toBeGreaterThan(card!.y + card!.height);
+    expect(
+      await page.evaluate(() => document.documentElement.scrollWidth),
+    ).toBeLessThanOrEqual(await page.evaluate(() => window.innerWidth));
+  }
+});
+
 test("legal pages return to the signed-in settings after a reload", async ({
   page,
   context,
